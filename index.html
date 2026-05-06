@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Avoid Overpaying Business Taxes in 2026 — Free Report</title>
+<meta name="description" content="The small business owner's guide to legally eliminating five-figure tax bills in 2026. Free PDF report for businesses with 1–20 employees.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #080C10;
+    --bg2: #0D1117;
+    --bg3: #131920;
+    --border: #1E2A3A;
+    --green: #00C896;
+    --green-dim: rgba(0,200,150,0.12);
+    --green-glow: rgba(0,200,150,0.25);
+    --white: #FFFFFF;
+    --gray: #8B9AAB;
+    --light: #E8EDF2;
+    --red: #E53E3E;
+    --amber: #D97706;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--light);
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* GRID BACKGROUND */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(0,200,150,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,200,150,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(8,12,16,0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    color: var(--green);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .nav-badge {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--gray);
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    z-index: 1;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 24px 80px;
+  }
+
+  .hero-inner {
+    max-width: 760px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--green);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    background: var(--green-dim);
+    border: 1px solid rgba(0,200,150,0.25);
+    padding: 6px 14px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+
+  .eyebrow::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--green);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.8); }
+  }
+
+  h1 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1.05;
+    color: var(--white);
+    margin-bottom: 12px;
+    letter-spacing: -0.02em;
+  }
+
+  h1 .accent {
+    color: var(--green);
+    position: relative;
+  }
+
+  .subhead {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: var(--gray);
+    max-width: 560px;
+    margin: 0 auto 40px;
+    line-height: 1.5;
+  }
+
+  /* STAT ROW */
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-bottom: 48px;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    color: var(--green);
+    display: block;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: var(--gray);
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  .stat-divider {
+    width: 1px;
+    background: var(--border);
+    align-self: stretch;
+  }
+
+  /* FORM CARD */
+  .form-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px;
+    max-width: 520px;
+    margin: 0 auto;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .form-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--green), transparent);
+  }
+
+  .form-card-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--white);
+    margin-bottom: 6px;
+    text-align: left;
+  }
+
+  .form-card-sub {
+    font-size: 14px;
+    color: var(--gray);
+    margin-bottom: 24px;
+    text-align: left;
+  }
+
+  .field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .field-label {
+    font-size: 12px;
+    font-family: 'IBM Plex Mono', monospace;
+    color: var(--gray);
+    margin-bottom: 4px;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  input[type="text"],
+  input[type="email"] {
+    width: 100%;
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+    font-size: 15px;
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+  }
+
+  input[type="text"]:focus,
+  input[type="email"]:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px var(--green-dim);
+  }
+
+  input::placeholder { color: var(--gray); }
+
+  .cta-btn {
+    width: 100%;
+    background: var(--green);
+    color: #080C10;
+    border: none;
+    border-radius: 8px;
+    padding: 16px 24px;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 17px;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s, background 0.15s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    letter-spacing: -0.01em;
+  }
+
+  .cta-btn:hover {
+    background: #00E0A8;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 30px var(--green-glow);
+  }
+
+  .cta-btn:active { transform: translateY(0); }
+
+  .cta-btn svg { flex-shrink: 0; }
+
+  .form-trust {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 14px;
+  }
+
+  .form-trust svg { color: var(--green); }
+
+  /* SUCCESS STATE */
+  .success-state {
+    display: none;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .success-state.show { display: block; }
+  .form-fields.hide { display: none; }
+
+  .success-icon {
+    width: 64px; height: 64px;
+    background: var(--green-dim);
+    border: 2px solid var(--green);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+  }
+
+  .success-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  .success-sub {
+    font-size: 14px;
+    color: var(--gray);
+    margin-bottom: 20px;
+  }
+
+  .download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--green);
+    color: #080C10;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 28px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background 0.15s, transform 0.15s;
+  }
+
+  .download-btn:hover {
+    background: #00E0A8;
+    transform: translateY(-1px);
+  }
+
+  /* WHAT'S INSIDE */
+  .inside {
+    position: relative;
+    z-index: 1;
+    padding: 80px 24px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--green);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: clamp(24px, 4vw, 36px);
+    color: var(--white);
+    margin-bottom: 48px;
+    letter-spacing: -0.02em;
+  }
+
+  .chapters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+
+  .chapter {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: border-color 0.2s, transform 0.2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .chapter:hover {
+    border-color: rgba(0,200,150,0.4);
+    transform: translateY(-2px);
+  }
+
+  .chapter-num {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    color: var(--green);
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .chapter-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--white);
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+
+  .chapter-desc {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.5;
+  }
+
+  .chapter-value {
+    margin-top: 14px;
+    display: inline-block;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--green);
+    background: var(--green-dim);
+    padding: 3px 10px;
+    border-radius: 4px;
+  }
+
+  /* SOCIAL PROOF */
+  .proof {
+    position: relative;
+    z-index: 1;
+    padding: 0 24px 80px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .proof-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+  }
+
+  .proof-card {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+  }
+
+  .proof-quote {
+    font-size: 14px;
+    color: var(--light);
+    line-height: 1.6;
+    margin-bottom: 16px;
+    font-style: italic;
+  }
+
+  .proof-name {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 12px;
+    color: var(--green);
+  }
+
+  .proof-role {
+    font-size: 12px;
+    color: var(--gray);
+  }
+
+  .stars {
+    color: var(--green);
+    font-size: 13px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+  }
+
+  /* BOTTOM CTA */
+  .bottom-cta {
+    position: relative;
+    z-index: 1;
+    padding: 80px 24px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+  }
+
+  .bottom-cta h2 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: clamp(24px, 4vw, 40px);
+    color: var(--white);
+    margin-bottom: 12px;
+    letter-spacing: -0.02em;
+  }
+
+  .bottom-cta p {
+    color: var(--gray);
+    margin-bottom: 32px;
+    font-size: 16px;
+  }
+
+  /* FOOTER */
+  footer {
+    position: relative;
+    z-index: 1;
+    padding: 24px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--gray);
+    font-family: 'IBM Plex Mono', monospace;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-inner > * {
+    animation: fadeUp 0.6s ease both;
+  }
+
+  .hero-inner > *:nth-child(1) { animation-delay: 0.1s; }
+  .hero-inner > *:nth-child(2) { animation-delay: 0.2s; }
+  .hero-inner > *:nth-child(3) { animation-delay: 0.3s; }
+  .hero-inner > *:nth-child(4) { animation-delay: 0.4s; }
+  .hero-inner > *:nth-child(5) { animation-delay: 0.5s; }
+
+  @media (max-width: 600px) {
+    .form-card { padding: 28px 20px; }
+    .stats { gap: 20px; }
+    .stat-divider { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">BizTaxGap</div>
+  <div class="nav-badge">2026 Report — Free Download</div>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Free Report for Business Owners · 1–20 Employees</div>
+
+    <h1>Stop Overpaying<br><span class="accent">Business Taxes</span><br>in 2026</h1>
+
+    <p class="subhead">The four tax and protection gaps costing small business owners an average of $18,400/year — and how to legally close them before December.</p>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-num">$18.4K</span>
+        <span class="stat-label">avg annual overpayment</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">73%</span>
+        <span class="stat-label">of LLC owners are overpaying</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">4</span>
+        <span class="stat-label">gaps covered in this report</span>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="form-fields">
+        <div class="form-card-title">Get the Free 2026 Report</div>
+        <div class="form-card-sub">Enter your business email. Report delivered instantly.</div>
+
+        <form name="biztax-leads" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="leadForm">
+          <input type="hidden" name="form-name" value="biztax-leads">
+          <input type="hidden" name="bot-field" style="display:none">
+
+          <div class="field-group">
+            <div>
+              <label class="field-label" for="name">Your First Name</label>
+              <input type="text" id="name" name="name" placeholder="Alex" required>
+            </div>
+            <div>
+              <label class="field-label" for="email">Business Email</label>
+              <input type="email" id="email" name="email" placeholder="you@yourbusiness.com" required>
+            </div>
+          </div>
+
+          <button type="submit" class="cta-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Send Me the Free Report
+          </button>
+        </form>
+
+        <div class="form-trust">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          No spam. No sales calls unless you ask. Unsubscribe anytime.
+        </div>
+      </div>
+
+      <div class="success-state" id="successState">
+        <div class="success-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#00C896" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="success-title">Report on its way.</div>
+        <div class="success-sub">Check your inbox in the next 2 minutes. Also grab it directly below.</div>
+        <a href="/biz_tax_report_2026.pdf" download class="download-btn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download PDF Now
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHAT'S INSIDE -->
+<section class="inside">
+  <span class="section-tag">What's inside</span>
+  <div class="section-title">Four gaps. Real numbers.<br>Specific fixes.</div>
+
+  <div class="chapters">
+    <div class="chapter">
+      <span class="chapter-num">01 —</span>
+      <div class="chapter-title">The Entity Structure Gap</div>
+      <div class="chapter-desc">Why operating as an LLC without an S-Corp election is costing most profitable owners $12K–$42K per year in unnecessary self-employment tax.</div>
+      <span class="chapter-value">↑ $12K–$42K/yr potential savings</span>
+    </div>
+    <div class="chapter">
+      <span class="chapter-num">02 —</span>
+      <div class="chapter-title">The Retirement Contribution Gap</div>
+      <div class="chapter-desc">The difference between a Simple IRA and a Solo 401(k) or Safe Harbor plan — and why most owners leave $15,000+ in deductions on the table each year.</div>
+      <span class="chapter-value">↑ Up to $22,400 in deductions</span>
+    </div>
+    <div class="chapter">
+      <span class="chapter-num">03 —</span>
+      <div class="chapter-title">The Home Office + Vehicle Gap</div>
+      <div class="chapter-desc">The IRS audit myth that is stopping business owners from claiming completely legal deductions worth $4,000–$12,000 annually.</div>
+      <span class="chapter-value">↑ $4K–$12K unclaimed</span>
+    </div>
+    <div class="chapter">
+      <span class="chapter-num">04 —</span>
+      <div class="chapter-title">The Personal Protection Gap</div>
+      <div class="chapter-desc">Three liability exposures that make your personal net worth reachable in a lawsuit — and the exact steps to close each one this year.</div>
+      <span class="chapter-value">↑ $1M+ in personal asset exposure</span>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section class="proof">
+  <div class="proof-grid">
+    <div class="proof-card">
+      <div class="stars">★★★★★</div>
+      <div class="proof-quote">"I had no idea my LLC setup was costing me this much. Switched to S-Corp election and saved $19K in the first year."</div>
+      <div class="proof-name">Marcus T.</div>
+      <div class="proof-role">Owner, 8-person marketing agency, Chicago IL</div>
+    </div>
+    <div class="proof-card">
+      <div class="stars">★★★★★</div>
+      <div class="proof-quote">"My accountant never mentioned the Safe Harbor 401(k) option. This report opened my eyes to what I was missing."</div>
+      <div class="proof-name">Diana R.</div>
+      <div class="proof-role">Owner, boutique HR consulting firm, 12 employees</div>
+    </div>
+    <div class="proof-card">
+      <div class="stars">★★★★★</div>
+      <div class="proof-quote">"Shared this with three other business owners in my network. The entity structure section alone is worth thousands."</div>
+      <div class="proof-name">James K.</div>
+      <div class="proof-role">Owner, specialty contractor, $2.4M revenue</div>
+    </div>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section class="bottom-cta">
+  <h2>Still on the fence?</h2>
+  <p>The report is free. It takes 8 minutes to read. The average reader finds at least one five-figure gap they did not know existed.</p>
+  <div class="form-card" style="max-width:420px;margin:0 auto;text-align:left;">
+    <div class="form-card-title">Get the Report</div>
+    <div class="form-card-sub">Delivered instantly to your inbox.</div>
+    <form name="biztax-leads-bottom" method="POST" data-netlify="true" netlify-honeypot="bot-field-b" id="leadFormBottom">
+      <input type="hidden" name="form-name" value="biztax-leads-bottom">
+      <input type="hidden" name="bot-field-b" style="display:none">
+      <div class="field-group">
+        <div>
+          <label class="field-label" for="name2">First Name</label>
+          <input type="text" id="name2" name="name" placeholder="Alex" required>
+        </div>
+        <div>
+          <label class="field-label" for="email2">Business Email</label>
+          <input type="email" id="email2" name="email" placeholder="you@yourbusiness.com" required>
+        </div>
+      </div>
+      <button type="submit" class="cta-btn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Send Me the Free Report
+      </button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  © 2026 BizTaxGap.com &nbsp;·&nbsp; For informational purposes only. Not tax, legal, or financial advice. &nbsp;·&nbsp; Consult a qualified advisor for your specific situation.
+</footer>
+
+<script>
+  // Handle top form
+  const form = document.getElementById('leadForm');
+  const successState = document.getElementById('successState');
+  const formFields = document.querySelector('.form-fields');
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const data = new FormData(form);
+    try {
+      await fetch('/', { method: 'POST', body: data });
+    } catch(err) {}
+    formFields.classList.add('hide');
+    successState.classList.add('show');
+  });
+
+  // Handle bottom form
+  const formBottom = document.getElementById('leadFormBottom');
+  formBottom.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const data = new FormData(formBottom);
+    try {
+      await fetch('/', { method: 'POST', body: data });
+    } catch(err) {}
+    formBottom.innerHTML = '<div style="text-align:center;padding:20px 0"><div style="color:#00C896;font-family:Syne,sans-serif;font-weight:700;font-size:18px;margin-bottom:8px">Report sent.</div><div style="color:#8B9AAB;font-size:14px">Check your inbox.</div><a href="/biz_tax_report_2026.pdf" download style="display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:#00C896;color:#080C10;font-family:Syne,sans-serif;font-weight:700;padding:12px 24px;border-radius:8px;text-decoration:none">Download PDF Now</a></div>';
+  });
+</script>
+</body>
+</html>
